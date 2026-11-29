@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://trending.oopus.info/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://trending.oopus.info/date/20250918</loc>
@@ -1639,5 +1639,9 @@
   <url>
     <loc>https://trending.oopus.info/date/20261128</loc>
     <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://trending.oopus.info/date/20261129</loc>
+    <lastmod>2026-11-29</lastmod>
   </url>
 </urlset>
